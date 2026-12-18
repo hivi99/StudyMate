@@ -1,1 +1,1 @@
-A student productivity application where students can make plan there study session according to different study techniques and can even download the notes they create in the process and track their consistency through progress bar and maintain a streak
+A student productivity application where students can  plan there study session according to different study techniques such as Pomodoro,Feyman,Cornell,Active Recall,Spaced Repition and can even download the notes they create in the process and track their consistency through progress bar as well as  maintain a streak.
