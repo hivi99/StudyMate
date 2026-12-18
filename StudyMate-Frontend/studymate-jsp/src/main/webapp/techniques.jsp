@@ -1,0 +1,12 @@
+<%@ page pageEncoding="UTF-8" contentType="text/html; charset=UTF-8" %>
+<% String pageTitle="Study techniques"; String active="techniques"; %>
+<%@ include file="/WEB-INF/fragments/head.jspf" %><%@ include file="/WEB-INF/fragments/sidebar.jspf" %>
+<div class="page-intro anim-fade-up"><span class="eyebrow">STUDY SMARTER</span><h1>Find your focus technique</h1><p>Different tasks need different approaches. Click any technique to build a study plan with it.</p></div>
+<div class="technique-grid">
+ <a class="tech-card" href="plan.jsp?technique=pomodoro"><span class="tech-emoji" aria-label="Pomodoro logo"><svg class="tech-logo" aria-hidden="true"><use href="#t-pomodoro"/></svg></span><span class="tech-tag">FOCUS &amp; TIME</span><h3>Pomodoro</h3><p>Work in focused intervals with short breaks to maintain concentration.</p><div class="tech-meta">25 min focus · 5 min break</div></a>
+ <a class="tech-card" href="plan.jsp?technique=feynman"><span class="tech-emoji" aria-label="Feynman technique logo"><svg class="tech-logo" aria-hidden="true"><use href="#t-feynman"/></svg></span><span class="tech-tag">UNDERSTANDING</span><h3>Feynman technique</h3><p>Explain a concept in simple language, identify gaps and revisit them.</p><div class="tech-meta">10m Explain · 8m Gaps · 7m Simplify</div></a>
+ <a class="tech-card" href="plan.jsp?technique=active"><span class="tech-emoji" aria-label="Active recall logo"><svg class="tech-logo" aria-hidden="true"><use href="#t-active"/></svg></span><span class="tech-tag">SELF-TESTING</span><h3>Active recall</h3><p>Retrieve information from memory instead of simply rereading notes.</p><div class="tech-meta">8m Question · 10m Recall · 7m Check</div></a>
+ <a class="tech-card" href="plan.jsp?technique=spaced"><span class="tech-emoji" aria-label="Spaced repetition logo"><svg class="tech-logo" aria-hidden="true"><use href="#t-spaced"/></svg></span><span class="tech-tag">LONG-TERM MEMORY</span><h3>Spaced repetition</h3><p>Review information at increasing intervals to strengthen retention.</p><div class="tech-meta">8m Recall · 10m Review · 5m Plan</div></a>
+ <a class="tech-card" href="plan.jsp?technique=cornell"><span class="tech-emoji" aria-label="Cornell notes logo"><svg class="tech-logo" aria-hidden="true"><use href="#t-cornell"/></svg></span><span class="tech-tag">NOTE TAKING</span><h3>Cornell notes</h3><p>Organise notes into cues, detailed notes and a short summary.</p><div class="tech-meta">12m Notes · 8m Cues · 5m Summary</div></a>
+</div>
+<%@ include file="/WEB-INF/fragments/footer.jspf" %>

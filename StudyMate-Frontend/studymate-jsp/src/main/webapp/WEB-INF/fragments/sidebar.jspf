@@ -1,0 +1,20 @@
+<%@ include file="/WEB-INF/fragments/icons.jspf" %>
+<div class="app-shell">
+<aside class="sidebar">
+ <a class="brand" href="index.jsp"><%@ include file="/WEB-INF/fragments/logo.jspf" %><span>Study<span class="brand-accent">Mate</span></span></a>
+ <div class="side-label">WORKSPACE</div>
+ <nav class="side-nav">
+  <a href="index.jsp" class="<%= "today".equals(active) ? "active" : "" %>"><svg class="ic"><use href="#i-home"/></svg><span>Dashboard</span></a>
+  <a href="plan.jsp" class="<%= "plan".equals(active) ? "active" : "" %>"><svg class="ic"><use href="#i-calendar"/></svg><span>My study plan</span></a>
+  <a href="techniques.jsp" class="<%= "techniques".equals(active) ? "active" : "" %>"><svg class="ic"><use href="#i-book"/></svg><span>Techniques</span></a>
+  <a href="notes.jsp" class="<%= "notes".equals(active) ? "active" : "" %>"><svg class="ic"><use href="#i-spark"/></svg><span>Saved notes</span></a>
+  <a href="progress.jsp" class="<%= "progress".equals(active) ? "active" : "" %>"><svg class="ic"><use href="#i-chart"/></svg><span>Progress</span></a>
+ </nav>
+ <div class="sidebar-bottom">
+  <div class="profile-mini"><span class="avatar">S</span><span><b id="side-user">Student</b><small>My study space</small></span></div>
+  <a class="signout" href="signin.jsp"><svg class="ic"><use href="#i-logout"/></svg><span>Sign out</span></a>
+ </div>
+</aside>
+<div class="main-area">
+<header class="topbar"><div><div class="eyebrow">YOUR PERSONAL STUDY SPACE</div><h2><%= pageTitle %></h2></div><div class="top-actions"><span class="top-date" id="today-date"></span><details class="student-menu"><summary class="student-menu-trigger"><span class="avatar avatar-top" id="top-avatar">S</span><span class="top-name" id="top-user">Student</span><svg class="ic menu-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><div class="student-menu-panel"><small class="student-menu-heading">SIGNED IN AS</small><b id="menu-user">Student</b><span id="menu-email">student@example.com</span><div class="student-menu-divider"></div><a href="onboarding.jsp">My Profile</a><a href="plan.jsp">My Study Plan</a><a href="signin.jsp" id="menu-signout">Sign out</a></div></details></div></header>
+<main class="page-content">

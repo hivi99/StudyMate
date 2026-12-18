@@ -1,0 +1,7 @@
+com\studymate\goal\PlanGeneratorServiceTest.class
+com\studymate\progress\ProgressControllerTest.class
+com\studymate\technique\TechniqueControllerTest.class
+com\studymate\session\TaskAndSessionControllerTest.class
+com\studymate\progress\StreakCalculatorTest.class
+com\studymate\auth\AuthControllerSecurityTest.class
+com\studymate\goal\GoalControllerTest.class
